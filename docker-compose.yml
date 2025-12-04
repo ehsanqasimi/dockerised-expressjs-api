@@ -8,7 +8,7 @@ services:
       - "3000:3000"
     environment:
       - PORT=3000
-      - MONGODB_URI=mongodb://admin:Mymoneyher3@5.223.62.65:27017/taskdb?authSource=admin
+      - MONGODB_URI=${MONGODB_URI}
     depends_on:
       - mongodb
     restart: unless-stopped
